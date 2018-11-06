@@ -1,3 +1,33 @@
+# Quarter 1 Goals
+Short pitch - You are a lonely painter stuck under the weight of an oppressive regime that stifles your creativity. Fight your way through your dystopian city in a Castle-Crashers style beat-em-up to paint your magnum opus on a government building!
+
+Features
+* **Platforming movement**
+* **“Health” (paint left in bucket)**
+* Basic melee combat
+   * **Light attack**
+   * Heavy attack
+* Basic enemy combat AI
+* **Basic enemy stealth AI (patrols, vision)**
+* **Mural painted at the end depending on health**
+* Health/paint pickups
+* High score system
+* One hand-made level
+
+Stretch goals    
+* More in depth stealth elements (hiding places, distractions)
+* More in depth platforming elements (hazards)
+* **Paint splatter shader on environment and enemies**
+* Enemy’s health represented by how colorful they are
+* Multiple playable characters (ranged, “caster”, heavy)
+* Select color of paint (character customization)
+* Different enemy types
+* Multiple unique boss fights
+* 1-4 players co-op
+* More involved story/NPC characters
+
+## Weekly Stand-up
+
 **Week of Oct 29**
 
 Nick - starting menu, end of level, starting design/lighting of background   
