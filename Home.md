@@ -17,6 +17,8 @@ Features
 Stretch goals    
 * More in depth stealth elements (hiding places, distractions)
 * More in depth platforming elements (hazards)
+* Dodge roll
+* Sound
 * **Paint splatter shader on environment and enemies**
 * Enemy’s health represented by how colorful they are
 * Multiple playable characters (ranged, “caster”, heavy)
@@ -28,8 +30,15 @@ Stretch goals
 
 ## Weekly Stand-up
 
+**Week of Nov 5**
+
+All - thing about possible titles and one-sentence slogans   
+Nick - heavy attack, level, pause menu/death menu   stretch goal - sounds   
+Eitan - paint pickup, high score   stretch goal - soundtrack (music/ambient?)   
+Ben - enemy attack animation/doing damage, stealth "detection timer"    stretch goal - idle animation for enemies
+
 **Week of Oct 29**
 
 Nick - starting menu, end of level, starting design/lighting of background   
-Eitan - finishing heavy attack, making progress bar, look into tinting mesh based on health   
+Eitan - finishing heavy attack, making progress bar, look into tinting mesh based on health
 Ben - improving AI, adding combat?    stretch goal - stationary "turret" AI
