@@ -32,7 +32,7 @@ Stretch goals
 
 **Week of Nov 5**
 
-All - thing about possible titles and one-sentence slogans   
+All - think about possible titles and one-sentence slogans   
 Nick - heavy attack, level, pause menu/death menu   stretch goal - sounds   
 Eitan - paint pickup, high score   stretch goal - soundtrack (music/ambient?)   
 Ben - enemy attack animation/doing damage, stealth "detection timer"    stretch goal - idle animation for enemies
