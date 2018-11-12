@@ -4,15 +4,15 @@ Short pitch - You are a lonely painter stuck under the weight of an oppressive r
 Features
 * **Platforming movement**
 * **“Health” (paint left in bucket)**
-* Basic melee combat
+* **Basic melee combat**
    * **Light attack**
-   * Heavy attack
-* Basic enemy combat AI
+   * **Heavy attack**
+* **Basic enemy combat AI**
 * **Basic enemy stealth AI (patrols, vision)**
 * **Mural painted at the end depending on health**
-* Health/paint pickups
-* High score system
-* One hand-made level
+* **Health/paint pickups**
+* **High score system**
+* **One hand-made level**
 
 Stretch goals    
 * More in depth stealth elements (hiding places, distractions)
