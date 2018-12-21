@@ -1,3 +1,15 @@
+# Quarter 2 Goals   
+* Platforming movement
+* Resource meter
+* Stealth-based combat - distraction
+* Enemy stealth AI - patrols, stationary
+* Stealth Indicators - vision, detection
+* Mural high scores
+* Paint pickups
+* One hand-made level
+* Saving/Checkpoints
+* Hazards
+
 # Quarter 1 Goals
 Short pitch - You are a lonely painter stuck under the weight of an oppressive regime that stifles your creativity. Fight your way through your dystopian city in a Castle-Crashers style beat-em-up to paint your magnum opus on a government building!
 
