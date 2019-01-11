@@ -7,12 +7,17 @@
 * Restart level on hit
 
 **By Week 4**
-* Finish new paint type
+* Finish new paint thrown
+* Finish new paint effect
 * AI Cleanup, new janitor type?
 
 **Week 5**
 * Response to feedback + catch-up/tweak
-* More level design 
+* More level design
+
+**Week 6**
+* Paint #2
+* Paint #3
 
 **Notes**
 * Shifted Level Design earlier in schedule 
