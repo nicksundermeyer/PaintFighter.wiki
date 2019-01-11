@@ -1,3 +1,28 @@
+# Q2 Week 1 Meeting
+##  Revised Goals/Schedule
+**By Week 3**
+* Finish Distraction / Start new paint type throwing (Nick)
+* Finish Basic Level / Start new paint type effect (Eitan)
+* Finish AI Distraction / Vision (Ben)
+* Restart level on hit
+
+**By Week 4**
+* Finish new paint type
+* AI Cleanup, new janitor type?
+
+**Week 5**
+* Response to feedback + catch-up/tweak
+* More level design 
+
+**Notes**
+* Shifted Level Design earlier in schedule 
+* Playtesting -> Every week after 3.
+* Hazards not as important, will come naturally with level design
+* High score system not as important with added paint types 
+* Saving system ideas: Auto save after each level "section", Save resources to save wherever?
+* Infinite paint/no resource meters
+
+
 # Quarter 2 Goals   
 * Platforming movement
 * Resource meter
