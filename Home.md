@@ -1,9 +1,32 @@
+# Q2 Week 2 Meeting
+##  Goals update
+**By Week 3**
+* Finish Distraction / Start new paint type throwing (Nick)
+   * Arc trace visual
+   * Camera Change
+   * Avoid character snapping
+   * Distance snapping tweaks
+   * Menu work with controller
+* Finish Basic Level / Start new paint type effect (Eitan)
+* Finish AI Distraction / Vision (Ben)
+   * Detection cone?
+   * Add noise
+* Restart level on hit (Eitan)
+   * Needs full damage
+   * Add delay
+   * Don't show menu
+
 # Q2 Week 1 Meeting
 ##  Revised Goals/Schedule
 **By Week 3**
 * Finish Distraction / Start new paint type throwing (Nick)
+   * Arc trace visual
+   * Camera Change
+   * Avoid character snapping
+   * Distance snapping tweaks
 * Finish Basic Level / Start new paint type effect (Eitan)
 * Finish AI Distraction / Vision (Ben)
+   * 
 * Restart level on hit
 
 **By Week 4**
