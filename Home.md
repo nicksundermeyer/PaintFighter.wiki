@@ -16,6 +16,10 @@
    * Add delay
    * Don't show menu
 
+* Stretch
+   * One more paint type thrown (nick)
+   * New paint effect (Eitan)
+
 # Q2 Week 1 Meeting
 ##  Revised Goals/Schedule
 **By Week 3**
