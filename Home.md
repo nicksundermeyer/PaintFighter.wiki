@@ -8,17 +8,24 @@
    * Distance snapping tweaks
    * Menu work with controller
 * Finish Basic Level / Start new paint type effect (Eitan)
-* Finish AI Distraction / Vision (Ben)
-   * Detection cone?
+   * More interaction of paint and environment (buttons/physics objects/block enemies)
+* Finish AI Distraction/vision (Ben)
    * Add noise
+* AI Stealth indicator (Ben/Nick)
+   * Cone with material?
 * Restart level on hit (Eitan)
    * Needs full damage
    * Add delay
    * Don't show menu
-
 * Stretch
    * One more paint type thrown (nick)
    * New paint effect (Eitan)
+
+***
+* Notes
+  * Push playtest back week? We need to get a better idea of what we like before we test what other people like.
+  * Play MotN to see their throwing mech.
+
 
 # Q2 Week 1 Meeting
 ##  Revised Goals/Schedule
