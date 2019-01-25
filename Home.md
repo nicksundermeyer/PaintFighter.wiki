@@ -1,5 +1,16 @@
 # Q2 Week 3 Meeting
-* Need a level for playtesting Friday. Meet during week for intensive level design.
+**For Week 4**
+* Need a level for playtesting Friday. Meet during week for intensive level design and playtest plan. (everyone - 1/29 7:00 Library)
+* Cleanup AI and AI cleanup (Ben)
+* Watch critique GDC talk
+**Playtesting notes**
+* SET A GOAL (don't tell)
+* Don't say much (can tell some things like temp art, etc.)
+* Listen! and Ask (don't lead)
+* We want to facilitate *Critique*
+* Consistent feedback 
+* Try to get all thoughts as they play
+
 
 # Q2 Week 2 Meeting
 ##  Goals update
