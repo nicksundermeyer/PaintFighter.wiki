@@ -1,3 +1,6 @@
+# Q2 Week 3 Meeting
+* Need a level for playtesting Friday. Meet during week for intensive level design.
+
 # Q2 Week 2 Meeting
 ##  Goals update
 **By Week 3**
