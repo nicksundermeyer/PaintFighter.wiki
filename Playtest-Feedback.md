@@ -1,4 +1,4 @@
-**Playtest 1 - Nicky Britt (nicky@dusk.games)**
+**Playtest 1 - Nicky Britt (nicky@dusk.games)**   
 immediately presses all buttons
 tries out combat - hitting, heavy attack still in
 trying out aiming
