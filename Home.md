@@ -1,3 +1,20 @@
+# Q2 Week 5 Meeting
+** For Week 6 **
+* Quick throw
+* Only basic paint for distraction
+* Fix bug with aim trace
+* Level Design Tweaks
+   * Remove First enemy
+   * Make throw tut more obvious
+   * Always see platform you are jumping to ( No scary blackness/drops)
+   * Improve enemy/wall encounter 
+* Improve enemy behavior/make detection more clear
+* More Paints
+* Stretch - start working on checkpoints
+* Stretch - start thinking level design for paints
+
+# Q2 Week 4 Playtest
+
 # Q2 Week 3 Meeting
 **For Week 4**
 * Need a level for playtesting Friday. Meet during week for intensive level design and playtest plan. (everyone - 1/29 7:00 Library)
