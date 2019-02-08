@@ -1,17 +1,27 @@
 # Q2 Week 5 Meeting
 ** For Week 6 **
 * Quick throw
-* Only basic paint for distraction
-* Fix bug with aim trace
-* Level Design Tweaks
+* Only basic paint for distraction (Nick)
+* Fix bug with aim trace (Nick)
+* Level Design Tweaks (Ben/Eitan)
    * Remove First enemy
    * Make throw tut more obvious
    * Always see platform you are jumping to ( No scary blackness/drops)
    * Improve enemy/wall encounter 
-* Improve enemy behavior/make detection more clear
-* More Paints
+* Improve enemy behavior/make detection more clear (Ben)
+* More Paints (Nick)
 * Stretch - start working on checkpoints
 * Stretch - start thinking level design for paints
+
+** Overall Goals Update **
+* Platforming movement
+* New Paint Types
+* Stealth Mechanics - distraction, speed
+* Enemy stealth AI - patrols, stationary
+* Stealth Indicators - vision, detection
+* One Large Level
+* Saving/Checkpoints
+* Hazards / multiple platform types
 
 # Q2 Week 4 Playtest
 
