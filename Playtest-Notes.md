@@ -1,5 +1,7 @@
 **Playtest 2 - Eddy Rogers**
+
 Information given was to ignore the art and the lack of music.
+
 Did not have a controller for this playtest and used mouse and keyboard.
 Eddy has a background of playing games on a competitive level.
 Tried to quickly go through each aspect of the level.
