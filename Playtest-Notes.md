@@ -1,24 +1,18 @@
 **Playtest 2 - Eddy Rogers**
 
-Information given was to ignore the art and the lack of music.
+Information given was to ignore the art and the lack of music. We did not have a controller for this playtest and used mouse and keyboard.
 
-Did not have a controller for this playtest and used mouse and keyboard.
-Eddy has a background of playing games on a competitive level.
-Tried to quickly go through each aspect of the level.
-Almost always was going forward when he was trying new controls very focused on quickly completing the level.
-didn't really care much about the enemy below but did not understand why the platform was in the background.
-said that he could not figure out how to get to that platform and was stuck.
-I translated the control symbols to mouse keyboard control symbols for him and he got it.
-suggested that the platform should first appear in the normal path vs in the background to make it more obvious.
-was able to simply sprint past the second AI by jumping.
-at the 3rd enemy he was trying to figure out how to jump throw to distract the AI.
-used the projectile view to watch the enemy.
-didn't really stop for the enemy just tried to keep going past with a jump throw as he was moving.
-fell into the pit and took a little bit to figure out the super jump.
-super jumped so far past the last enemy that it didn't trigger.
-super jumped over the end of the level and did not trigger the mural.
-When the mural was triggered started spamming paint over it in victory.
-restarting the level after completion did not work from the menu.
+Eddy has a background of playing games on a competitive level, so he wanted to complete it quickly. Almost always was going forward when he was trying new controls very focused on quickly completing the level. Didn't really care much about the enemy below but did not understand why the platform was in the background. Said that he could not figure out how to get to that platform and was stuck. I translated the control symbols to mouse keyboard control symbols for him and he got it very quickly. Suggested that the platform should first appear in the normal path vs in the background to make it more obvious.
+
+Was able to simply sprint past the second AI by jumping.
+
+At the 3rd enemy he was trying to figure out how to jump throw to distract the AI. Used the projectile view to watch the enemy. Didn't really stop for the enemy to time when it was looking away just tried to keep going past with a jump throw as he was moving.
+
+Fell into the pit and took a little bit to figure out the super jump.
+
+Super jumped so far past the last enemy that it didn't trigger. Super jumped over the end of the level and did not trigger the mural. 
+
+When the mural was triggered started spamming paint over it in victory. Restarting the level after completion did not work from the menu.
 
 Had a few suggestion
 * Wanted the projectile platform inline with the player for its first appearance
