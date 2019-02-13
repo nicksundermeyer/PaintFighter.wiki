@@ -1,3 +1,27 @@
+**Playtest 2 - Eddy Rogers**
+Information given was to ignore the art and the lack of music.
+Did not have a controller for this playtest and used mouse and keyboard.
+Eddy has a background of playing games on a competitive level.
+Tried to quickly go through each aspect of the level.
+Almost always was going forward when he was trying new controls very focused on quickly completing the level.
+didn't really care much about the enemy below but did not understand why the platform was in the background.
+said that he could not figure out how to get to that platform and was stuck.
+I translated the control symbols to mouse keyboard control symbols for him and he got it.
+suggested that the platform should first appear in the normal path vs in the background to make it more obvious.
+was able to simply sprint past the second AI by jumping.
+at the 3rd enemy he was trying to figure out how to jump throw to distract the AI.
+used the projectile view to watch the enemy.
+didn't really stop for the enemy just tried to keep going past with a jump throw as he was moving.
+fell into the pit and took a little bit to figure out the super jump.
+super jumped so far past the last enemy that it didn't trigger.
+super jumped over the end of the level and did not trigger the mural.
+When the mural was triggered started spamming paint over it in victory.
+restarting the level after completion did not work from the menu.
+
+Had a few suggestion
+* Wanted the projectile platform inline with the player for its first appearance
+* Wanted to make it so if you jumped on the bounce paint it would launch you as well
+
 **Playtest 1 - Nicky Britt (nicky@dusk.games)**   
 immediately presses all buttons
 tries out combat - hitting, heavy attack still in
