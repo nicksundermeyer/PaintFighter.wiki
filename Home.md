@@ -11,6 +11,10 @@
 * Stretch - add level components (extra platforms, hazards) (Eitan)
 * Stretch - make things bounce off bounce paint when landing (Nick)
 
+Still to do
+* Make tutorials switch between controller and keyboard prompts
+* Fix aiming line bug
+
 # Q2 Week 5 Meeting
 **For Week 6**
 * Quick throw
