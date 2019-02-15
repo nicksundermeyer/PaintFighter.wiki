@@ -1,5 +1,18 @@
+# Q2 Week 6 Meeting
+**For Week 7**
+* Tweak current paints (Nick)
+    * Paints affecting enemies
+    * Basic paint erasing other paints
+* Adding crouch (Nick)
+* Adding checkpoints (Ben)
+* Continuing AI tweaks (Ben)
+* New level design (Eitan)
+* Tutorial tweaks - for quick throw and speed paint (Eitan)
+* Stretch - add level components (extra platforms, hazards) (Eitan)
+* Stretch - make things bounce off bounce paint when landing (Nick)
+
 # Q2 Week 5 Meeting
-** For Week 6 **
+**For Week 6**
 * Quick throw
 * Only basic paint for distraction (Nick)
 * Fix bug with aim trace (Nick)
