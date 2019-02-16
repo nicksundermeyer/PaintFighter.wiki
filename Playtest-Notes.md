@@ -1,3 +1,50 @@
+**Playtest 4 - John Christensen**   
+
+hit start immediately, didn't look at help menu   
+
+not sure what paint does   
+thinks paint might be a shield type thing   
+not figuring out how to move right stick to aim   
+
+not sure if he missed something in first section and has to jump up   
+
+wasn't aware that the ball was under his control - couldn't tell that you could aim   
+
+wanted to try fighting the enemy - looked like the player had a bat or sword or something   
+wanted to see what would happen   
+
+confused about not being able to throw far - need an indicator   
+
+took a bit to realize it was only side scrolling   
+thought he could maybe go into the background   
+
+figured out red was a different projectile when he fell   
+throwing red on wall at first   
+took a bit to throw on ground then figured out it was bouncy - seemed excited when he finally figured it out   
+
+broken wall section definitely better, had to stop a bit and actually stealth by the guy   
+
+definitely need to teach  quick throw   
+
+confused by yellow platform at the end during "chase"   
+thinks he can use the platform to jump over the final wall   
+missed out on chase by jumping over guy   
+
+only time he didn't know what he was doing was the first tutorial section   
+
+kind of a happy accident discovering paint   
+felt like paint discovery wasn't that confusing, but would have saved some confusion   
+wasn't sure what green radius was at first   
+
+suggestion: see someone else pull of the trick using the paint, teaches you in world without needing text   
+
+favorite part was being able to plan   
+liked being able to throw into the background/environment and distract people   
+
+didn't understand aiming at all from the beginning   
+
+thought first section was a jump puzzle - maybe an arrow indicator to show that you need to move the stick around   
+
 **Playtest 3 - Evan Reierson**   
 opened help menu to see controls to start out with   
 pressed random buttons at the beginning and discovered most paint effects right away   
