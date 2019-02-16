@@ -16,6 +16,7 @@ Still to do
 * Fix aiming line bug
 * Make aiming speed scale with screen size on controller
 * Add UI element to show when something is too far to throw to
+* Allow holding down button to paint
 
 # Q2 Week 5 Meeting
 **For Week 6**
