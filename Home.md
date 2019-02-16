@@ -14,6 +14,7 @@
 Still to do
 * Make tutorials switch between controller and keyboard prompts
 * Fix aiming line bug
+* Make aiming speed scale with screen size on controller
 
 # Q2 Week 5 Meeting
 **For Week 6**
