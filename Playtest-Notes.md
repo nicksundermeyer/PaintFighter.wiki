@@ -4,7 +4,7 @@ very quickly figured out aiming with new reticle
 
 immediately got through first tutorial section   
 distracted enemy right away   
-saw the trigger and intuitively threw the button prompt   
+saw the trigger and intuitively threw at the button prompt   
 suggested something that you want to aim at from the beginning   
 
 add a ui element to indicate when something is too far to throw   
