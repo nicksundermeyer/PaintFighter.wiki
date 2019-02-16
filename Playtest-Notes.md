@@ -1,3 +1,44 @@
+**Playtest 3 - Evan Reierson**   
+opened help menu to see controls to start out with   
+pressed random buttons at the beginning and discovered most paint effects right away   
+thought he might be able to run into the background   
+
+new first tutorial extremely confusing, buttons in the wrong place   
+don't know that paint would move platforms   
+never learned how to aim, the new first tutorial didn't force him to learn   
+
+figured out that speed paint makes m faster by quick throwing onto ground   
+used jump paint to get out of pit instead   
+
+didn't figure out he could distract people with only the basic paint, because he switched paints early on and just tried to throw those   
+
+thinks the green circle might be a shield or something - need to make it obvious that it's an audio thing   
+if people switch to other paints before seeing first distractible enemy, they don't know how to distract people   
+
+enjoys running fast and jumping high   
+
+need to force player to distract an enemy before they learn about other paints   
+figured out the distraction paint later by accident   
+
+used quick throw the entire time   
+
+kinda wanted it to be full 3d movement   
+mainly wants to be able to run into the background because he can throw paint there   
+
+not sure how he feels about camera tilt down - almost wanted it to be more like that permanently   
+
+suggested first person - wants to be forced to look around corners and not know what's around him   
+
+wants to be able to hold down paint button to paint   
+
+wants to be able to move the aiming to the edge of the screen and move the camera further   
+
+wanted a little more text to tell you what each paint did   
+
+suggested "unlocking" paints to avoid problem of him discovering all paints immediately and not knowing what they did, could give tooltips about the effect of each paint   
+
+suggestion: make it so you lose as soon as you are detected/in an enemy's cone of vision, to make the stealth elements much more important   
+
 **Playtest 2 - Eddy Rogers**
 
 Information given was to ignore the art and the lack of music. We did not have a controller for this playtest and used mouse and keyboard.
