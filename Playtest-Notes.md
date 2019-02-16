@@ -1,3 +1,38 @@
+**Playtest 5 - Jake Randall**   
+
+very quickly figured out aiming with new reticle  
+
+immediately got through first tutorial section   
+distracted enemy right away   
+saw the trigger and intuitively threw the button prompt   
+suggested something that you want to aim at from the beginning   
+
+add a ui element to indicate when something is too far to throw   
+
+tried to just use the right stick to look around, didn't hit aim   
+maybe make look around be with right stick   
+
+switched paints and threw right away   
+didn't know what it did   
+
+wanted a prompt to tell you to jump once you threw the bounce paint   
+would like a little pop up to tell you what the paint did using text   
+
+asked for a small description of paint when you switch to it   
+
+was using aiming to check below him   
+
+wanted to try to get enemy to permanently look the other direction, or at least look for longer   
+
+didn't get the noise mechanics at first   
+thinks that enemies turning around quickly after being distracted is because they are alerted by falling - should make enemies spend longer distracted, give people a bigger window so they can tell it's actually doing something   
+make them less sensitive to noise/you and take longer to notice you   
+
+maybe a little difficult for a tutorial level   
+
+would like more explanation for the different paint types   
+describing controls and how they're laid out   
+
 **Playtest 4 - John Christensen**   
 
 hit start immediately, didn't look at help menu   
