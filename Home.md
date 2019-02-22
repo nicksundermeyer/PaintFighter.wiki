@@ -1,3 +1,20 @@
+# Q2 Week 7 Meeting
+**For Week 8**
+* More polished, longer second level (Eitan)
+* Finish tutorial section - add tutorials for speed paint, quick throw, crouch, switch to level 2 on completion (Nick)
+* Camera change - higher angle, further away, no change during aiming (Nick)
+* AI tweaks - slower turning, patrol point facing directions, wider field of view? (Ben)
+* Adding some indicator for moving platforms (Eitan)
+* Crouch hit bug (Ben)
+
+* Weekend - camera angle, tutorial level, reorganized second level, crouch hit bug, playtest with new people at the end of the weekend about flow from tutorial to second level
+
+Backlog/stretch (for later)
+* Make tutorials switch between controller and keyboard prompts
+* Fix aiming line bug
+* Add UI element to show when something is too far to throw to
+* Allow holding down button to paint
+
 # Q2 Week 6 Meeting
 **For Week 7**
 * Tweak current paints (Nick)
@@ -10,13 +27,6 @@
 * Tutorial tweaks - for quick throw and speed paint (Eitan)
 * Stretch - add level components (extra platforms, hazards) (Eitan)
 * Stretch - make things bounce off bounce paint when landing (Nick)
-
-Still to do
-* Make tutorials switch between controller and keyboard prompts
-* Fix aiming line bug
-* Make aiming speed scale with screen size on controller
-* Add UI element to show when something is too far to throw to
-* Allow holding down button to paint
 
 # Q2 Week 5 Meeting
 **For Week 6**
