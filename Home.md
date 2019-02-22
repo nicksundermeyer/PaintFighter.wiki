@@ -6,6 +6,7 @@
 * AI tweaks - slower turning, patrol point facing directions, wider field of view? (Ben)
 * Adding some indicator for moving platforms (Eitan)
 * Crouch hit bug (Ben)
+* Make a few level section designs (everyone)
 
 * Weekend - camera angle, tutorial level, reorganized second level, crouch hit bug, playtest with new people at the end of the weekend about flow from tutorial to second level
 
