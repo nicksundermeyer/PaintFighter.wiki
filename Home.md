@@ -15,6 +15,7 @@ Backlog/stretch (for later)
 * Fix aiming line bug
 * Add UI element to show when something is too far to throw to
 * Allow holding down button to paint
+* Make menus work with controller
 
 # Q2 Week 6 Meeting
 **For Week 7**
