@@ -1,3 +1,104 @@
+**Playtest 6 - Chris Floyd**
+
+Immediately figured out he can just go left or right.
+
+Compared to inside.
+
+Tries to figure out how the jump works. "Feels sort of sluggish."
+
+Feels like he loses less control when changing direction in the air.
+
+Read out the controls to figure out  the platform.
+
+Figured out how to throw and is trying to  learn what the projectile is for.
+
+Thought the green sphere was a placeholder for an explosion.
+
+Not much feedback from the AI. Wants to be able to see the AI by manipulating the camera so you can track enemies better.
+
+Read the pain and tested the waters by jumping on it to figure out what the bounce paint did.
+
+Might want checkpoints to be visible so the player knows when they have reached one.
+
+The speed paint only lasted a short amount of time.
+
+Enjoyed the ragdoll.
+
+Unsure of the yellow platforms purpose in the chase part of the tutorial.
+
+To much to do in the chase section. Have to little time to switch between paints and the importance of speed paint is lessened.
+
+Level 2:
+
+The visual indicator has to be a bit sharper you are detected at the end of platforms.
+
+Does not want to bother aiming.
+
+Would prefer to switch buttons as a trigger button vs the depad. The switching paint while running is tough so as a designer might not want to have many paints involved at one time.
+
+Reminds him of Planet Alpha.
+
+Wants a line for where you are walking in order for you to be able to throw paint easier.
+
+Figured out he can't attack.
+
+Just ran past the crouch section.
+
+Recommends looking at limbo and inside's visual cues to help the player understand where they can go and why.
+
+Guessed on combining the paints to get a combined effect after dieing a few times in the speed/jump pain section.
+
+Thoughts on the preparation for the second level:
+
+He thought it was not to overwhelming. He thought that the fact he thought to combine paints at the end was a good sign that the level was able to teach the concepts.
+
+Does not realize that he is throwing paint until to late in the tutorial. Want to consider how we are communicating paint as a core idea in our game.
+
+The patforms you hit to move are not intuitive and work mechanically but do not fit in the world particularly well.
+
+The tutorial prompts were clear and he thought that it taught him everything he needed to know.
+
+Felt like the blue paint would last longer.
+
+Do you want to have the player have to watch AI patterns before proceeding with the level.
+
+Desires the white paint to last a little longer. Have to use the tools you are given to precisely so it does not feel like you have much of a choice as a player.
+
+The choice was unclear for the first part of the second level. The AI on the above platform was distracting from the bottom puzzle.
+
+Thought the pain was a cool core mechanic but was interested to see more use of pain and more mechanics with paint. The paint feel a bit limited even though they are effective.
+
+Spray continuously instead of throwing out bombs of pain.
+
+Vessel is a game that would be good to look at for how to spray paint. 
+
+Change the reticle when it is online with you so you know when it will be in your path. Wanted the reticle to sort of get stuck a bit when you move it in line with your player.
+
+Biggest criticism or challenge is whether the effects can be a bit more over the top so they have a little more umf and have more of a pain impact on the game.
+
+The mechanics fall a little flat.
+
+Paint ideas:
+
+A paint that puts a hole in walls so you can walk through them.
+
+A paint that changes your state.
+
+A paint to change forms instead of a crouch button.
+
+Like the layered mechanics in the bounce paint and how you can bounce paint balls on it.
+
+Thinks the game was fun. Grasped the concepts fairly easily. When you finalize a game you polish the movement but might not be at this stage right now. The level feels a little fudgey which makes him want to rush through the level. Suggests making the AI more predictable in order for the player to have a bit more knowledge and may take the level slower. 
+
+No sense of being heard vs being scene. Wondering if there was coordination between the AI. The way the AI work kind of added to the slop factor so may be tweaked a bit to reduce that.
+
+Sensors that alert AI may be a cool feature in the future.
+
+The pacing felt good might want to add small breathers to add icing to the cake. Felt that the challenge went up gradually through the level except the end of the first level which was a bit much.
+
+Expect paint to cover over paint.
+
+
 **Playtest 5 - Jake Randall**   
 
 very quickly figured out aiming with new reticle  
