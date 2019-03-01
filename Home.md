@@ -16,6 +16,7 @@ Backlog/stretch (for later)
 * Add UI element to show when something is too far to throw to
 * Allow holding down button to paint
 * Make menus work with controller
+* Create a way for player to look around further - camera move with aiming, rule of thirds camera
 
 # Q2 Week 6 Meeting
 **For Week 7**
