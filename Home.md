@@ -4,7 +4,7 @@
 * Bigger paint hitboxes (Nick)
 * Change control scheme for switching paints to bumpers (Nick)
 * Make non-distraction paints able to be sprayed by holding down button (Nick)
-* Change chase section - make easier to escape and clear what you need to do, controls are too complex to easily do the section (Nick)
+* Change chase section, shift paint learning to before moving platform (Nick)
 * Add momentum jumping sections to level 2 (Nick)
 * Add some slower-paced sections in between (Eitan)
 * Tweaking moving platforms (Eitan)
