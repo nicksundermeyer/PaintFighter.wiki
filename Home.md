@@ -1,3 +1,27 @@
+# Q2 Week 8 Meeting
+**For Week 9**
+* Make paints erase on overlap instead of eraser paint (Nick)
+* Bigger paint hitboxes (Nick)
+* Change control scheme for switching paints to bumpers (Nick)
+* Make non-distraction paints able to be sprayed by holding down button (Nick)
+* Change chase section - make easier to escape and clear what you need to do, controls are too complex to easily do the section (Nick)
+* Add momentum jumping sections to level 2 (Nick)
+* Add some slower-paced sections in between (Eitan)
+* Tweaking moving platforms (Eitan)
+* Increase distraction time, have visual indicator for how long they are distracted - make it easier to do intended actions (sneaking), and harder once you get detected (Ben)
+* Make enemies always face in their movement direction when distracted (Ben)
+* Make enemies stop before reaching distraction (Ben)
+
+Backlog/stretch (for later)
+* Make tutorials switch between controller and keyboard prompts
+* Fix aiming line bug
+* Add UI element to show when something is too far to throw to
+* Allow holding down button to paint
+* Make menus work with controller
+* Create a way for player to look around further - camera move with aiming, rule of thirds camera
+* Figure out bug with not bouncing off paint when falling quickly
+* Smooth out AI turning when reaching patrol points (put interp into tick function)
+
 # Q2 Week 7 Meeting
 **For Week 8**
 * More polished, longer second level (Eitan)
@@ -9,14 +33,6 @@
 * Make a few level section designs (everyone)
 
 * Weekend - camera angle, tutorial level, reorganized second level, crouch hit bug, playtest with new people at the end of the weekend about flow from tutorial to second level
-
-Backlog/stretch (for later)
-* Make tutorials switch between controller and keyboard prompts
-* Fix aiming line bug
-* Add UI element to show when something is too far to throw to
-* Allow holding down button to paint
-* Make menus work with controller
-* Create a way for player to look around further - camera move with aiming, rule of thirds camera
 
 # Q2 Week 6 Meeting
 **For Week 7**
