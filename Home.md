@@ -11,7 +11,6 @@
 * Increase distraction time, have visual indicator for how long they are distracted - make it easier to do intended actions (sneaking), and harder once you get detected (Ben)
 * Make enemies always face in their movement direction when distracted (Ben)
 * Make enemies stop before reaching distraction (Ben)
-* Finalize list of 10 goals for the end of the quarter (Everyone)
 
 Backlog/stretch (for later)
 * Make tutorials switch between controller and keyboard prompts
