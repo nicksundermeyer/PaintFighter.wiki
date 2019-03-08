@@ -5,6 +5,14 @@
 * Pickup system and mural drawing at the end (Eitan)
 * Tutorial tweaks - quick throw tutorial, momentum tutorial, adding descriptions for advanced tutorials (Ben)
 
+Backlog/stretch
+* Make tutorials switch between controller and keyboard prompts
+* Fix aiming line bug
+* Add UI element to show when something is too far to throw to
+* Create a way for player to look around further - camera move with aiming, rule of thirds camera
+* Figure out bug with not bouncing off paint when falling quickly
+* Smooth out AI turning when reaching patrol points (put interp into tick function)
+
 # Q2 Week 8 Meeting
 **For Week 9**
 * Make paints erase on overlap instead of eraser paint (Nick)
@@ -18,16 +26,6 @@
 * Increase distraction time, have visual indicator for how long they are distracted - make it easier to do intended actions (sneaking), and harder once you get detected (Ben)
 * Make enemies always face in their movement direction when distracted (Ben)
 * Make enemies stop before reaching distraction (Ben)
-
-Backlog/stretch (for later)
-* Make tutorials switch between controller and keyboard prompts
-* Fix aiming line bug
-* Add UI element to show when something is too far to throw to
-* Allow holding down button to paint
-* Make menus work with controller
-* Create a way for player to look around further - camera move with aiming, rule of thirds camera
-* Figure out bug with not bouncing off paint when falling quickly
-* Smooth out AI turning when reaching patrol points (put interp into tick function)
 
 # Q2 Week 7 Meeting
 **For Week 8**
