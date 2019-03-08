@@ -3,7 +3,7 @@
 * Main menu working with controller (Nick)
 * Story to set up beginning of game (Nick)
 * Pickup system and mural drawing at the end (Eitan)
-* Tutorial tweaks - quick throw tutorial, momentum tutorial, adding descriptions for advanced tutorials (Ben)
+* Tutorial tweaks - quick throw tutorial, momentum tutorial, adding descriptions for advanced tutorials, move AI closer to broken wall (Ben)
 
 Backlog/stretch
 * Make tutorials switch between controller and keyboard prompts
