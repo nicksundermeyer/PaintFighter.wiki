@@ -1,3 +1,47 @@
+**Playtest 7 - Z (Serenity Forge)**
+
+comparisons to inside   
+called bounce paint - thought he had to bounce on it from a height   
+need tutorial for quick throw - using aiming all the time   
+
+difficulty aiming in 3d but only moving in 2d   
+can see why we have 3d mechanics in the platformer   
+need a tutorial for the quick throw   
+
+just speed painting by everyone   
+
+having trouble with depth perception   
+
+figured out quick paint later on his own   
+
+"so many buttons"   
+
+used quick throw constantly in front of him so he always had paint effects   
+
+likes the lenient save points   
+
+kinda weird the red one just erases the blue one   
+
+when you have to aim it slows down the pace of the game   
+wants to be able to quickly aim on line with himself   
+
+distracted by people in the background of the level   
+
+didn't have the first momentum jumping section which forced him to use the bounce paint to jump, so never learned that he could bounce off of it   
+
+thought maybe he could wall jump   
+
+in general:   
+lots of strong points   
+as a 2d platformer, more action compared to other games   
+good amount of stealth   
+good amount of 3d interaction, sort of hard to understand what is tying it all together   
+painting mechanic is good and unique   
+currently feels to crowded in terms of mechanics   
+you have so much power as a character that the stealth elements don't make a lot of sense   
+
+publishers care much more about the fantasy the game fulfills and its presentation than how the mechanics are   
+
 **Playtest 6 - Chris Floyd**
 
 Immediately figured out he can just go left or right.
