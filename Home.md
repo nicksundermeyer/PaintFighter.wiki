@@ -1,3 +1,10 @@
+# Q2 Week 9 Meeting
+**For Week 10**
+* Main menu working with controller (Nick)
+* Story to set up beginning of game (Nick)
+* Pickup system and mural drawing at the end (Eitan)
+* Tutorial tweaks - quick throw tutorial, momentum tutorial, adding descriptions for advanced tutorials (Ben)
+
 # Q2 Week 8 Meeting
 **For Week 9**
 * Make paints erase on overlap instead of eraser paint (Nick)
