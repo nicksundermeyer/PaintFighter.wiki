@@ -1,3 +1,51 @@
+## Aesthetics/UI
+* Sound
+   * Footsteps
+   * Paint throwing/landing
+   * Enemy sounds - walking, detection, hitting you
+   * Death
+   * Ambient sounds
+* Aesthetics
+   * Paintbrush/spraycan
+   * Pickup
+   * Particle effect for spraying paint
+   * Character models - player and enemies
+   * Background buildings
+   * Props
+   * Differentiation for walking plane
+   * Fog
+   * Lighting
+* UI
+   * Menus - main menu, settings menu, pause menu
+   * In-game UI - paint indicator, pickup collection indicator
+   * Make tutorials switch between controller and keyboard prompts
+   * Add UI element to show when something is too far to throw to
+   * Add aiming arc indicator
+
+## Bug List
+* Figure out bug with not bouncing off paint sometimes
+* Pickups going away when dying
+* Not respawning pickups on death
+* Momentum transfer on moving platforms when jumping
+
+## New/Improved Features
+* Smooth out AI turning when reaching patrol points (put interp into tick function)
+* Create a way for player to look around further - camera move with aiming, rule of thirds camera
+* New sections that combine paint mechanics
+* Saving to file
+* More complete story - ending, story along the way
+* Tutorials for pickups
+
+## Completed Features
+* Platforming movement
+* Paint mechanics - speed, jump
+* Stealth Mechanics - distraction, speed
+* Enemy stealth AI - patrols, detection behaviors
+* Stealth Indicators - vision, detection
+* Checkpoints
+* Hazards / multiple platform types
+* Multiple levels
+
 # Q2 Week 9 Meeting
 **For Week 10**
 * Main menu working with controller (Nick)
