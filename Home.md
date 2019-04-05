@@ -6,7 +6,7 @@
    * Death
    * Ambient sounds
 * Aesthetics
-   * Paintbrush/spraycan
+   * Paintbrush
    * Pickup
    * Particle effect for spraying paint
    * Character models - player and enemies
@@ -15,8 +15,10 @@
    * Differentiation for walking plane
    * Fog
    * Lighting
+   * Moving platforms
 * UI
    * Menus - main menu, settings menu, pause menu
+   * UI for detection, distraction, noise
    * In-game UI - paint indicator, pickup collection indicator
    * Make tutorials switch between controller and keyboard prompts
    * Add UI element to show when something is too far to throw to
