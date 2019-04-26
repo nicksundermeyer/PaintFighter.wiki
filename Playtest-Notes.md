@@ -1,3 +1,69 @@
+**Playtest 8 - Rachel Blue**   
+tried out controls while in the house   
+liked being able to aim in 3D while moving cursor in 2D   
+likes the particle effect trail   
+
+switched off white paint accidentally before first enemy and wasn't sure how to switch back   
+tried to run by enemy and got killed, then realized she needed to crouch and hide   
+
+tried to jump while crouched and got killed   
+liked that the particle effect for paint color, found it easy to see   
+
+didn't understand quick paint tutorial   
+need to disable aiming hitting tutorials   
+
+had trouble aiming along walking plane   
+wants to have aiming locked to axis   
+
+thought there might be an interaction button with the paint pickups   
+footsteps still happen while crouched   
+
+seems kind of unfair that enemies can move in 3D space while you only have 2D space to avoid them   
+
+didn't realize sound was important - thought enemy was seeing her when he was actually hearing her   
+
+thought white paint would distract permanently   
+
+quick throw tutorial wasn't good enough, didn't realize she could throw paint without aiming?   
+
+thought save point placement was good   
+
+wishes she could move camera to see better   
+
+didn't realize that paint distraction was a sound thing, thought it would be a permanent visual distraction for enemies that saw it as they walked by   
+
+figured out the distraction radius for paint later on   
+
+tried hard to get all the paint buckets, seemed to think they were required   
+
+didn't remember that you could hit platforms to move them around, need to repeat during tutorial section to make sure it's obvious   
+
+should try to put enemy patrols in the background to have them easier to see in spite of camera   
+
+noticed cursor changing red when going into the background, thought distance indicator was a bug   
+
+did a lot more preparation work when playing, was more patient than most players   
+
+could potentially make quick throw the way to aim along your path, while quickthrowing maybe push left and right on stick to increase and decrease projectile velocity   
+
+that's a scary jump into the void - couldn't see platform on first long speed jump   
+
+would prefer to have more control in the air for big jumps   
+
+had trouble figuring out perspective in space while in air, couldn't figure out where she was going to land   
+
+thought as you bounced up the platforms you would keep bouncing higher and higher   
+
+liked how stuff was introduced over time   
+
+liked throwing paint a lot and seeing the impact she made on the world   
+
+potentially would have liked a dynamic hint system for players stuck on different areas   
+
+move destination a lot closer on first bounce tutorial to make it easy to pass   
+
+maybe have first easy bounce tutorial that's possible to skip, then second tutorial where you fall a long way to teach the momentum mechanic that isn't possible to skip (to teach mechanic better)   
+
 **Playtest 7 - Z (Serenity Forge)**
 
 comparisons to inside   
