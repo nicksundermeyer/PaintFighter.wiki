@@ -1,3 +1,50 @@
+**Playtest 9 - Nicky pt2**
+
+likes the audio   
+noticed the looking up and down right away   
+would like to see a room or something when looking below apartment   
+apartment seems too large for human scale   
+
+confused why you can't throw when aiming far away   
+realized later that he was too far away   
+
+thought the aiming indicator changing red matched the target on the ground so that's what was meant to happen   
+wants aesthetic to match more - would prefer more flat textures at the beginning to match later buildings   
+
+can easily tell what paint is equipped   
+
+buildings at the end of the first level don't collide with paint - check collisions on all props and buildings   
+should probably make camera looking up/down reset more quickly   
+
+footsteps are pretty annoying with multiple enemies nearby - attenuation settings are probably too far   
+
+still thinks there is fall damage   
+
+details are aesthetically different on some of the props - don't match buildings and stuff   
+
+unclear if dying was because of out of bounds or fall damage   
+
+enemies won't move to a new distraction while they are investigating a distraction   
+
+used quick paint almost the entire time   
+
+don't know why he's collecting high quality paints   
+
+need a better checkpoint when collecting bucket on awning   
+
+camera has trouble when up against a building   
+
+expecting to keep bouncing higher up to terminal height when bouncing off paint   
+need to make it clear that fall damage isn't a thing   
+
+can't see next platform to go to at the end of second level   
+
+paints like crazy on the wall at the end   
+
+liked the new paint effects - almost feels too watery   
+
+expected enemies to be distracted by paint on the ground even if they see it after it's been thrown   
+
 **Playtest 8 - Rachel Blue**   
 tried out controls while in the house   
 liked being able to aim in 3D while moving cursor in 2D   
